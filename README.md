@@ -8,7 +8,7 @@ Password Project is a Python script that generates strong and secure random pass
 ## 📸 Screenshots
 
 ##  Password Generator Page
-![Password Generator Page](screenshots/Password-Generator.png)
+![Password Generator Page](screenshots/Password-Generation.png)
 
 ---
 
